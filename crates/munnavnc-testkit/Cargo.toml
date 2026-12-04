@@ -1,0 +1,11 @@
+[package]
+name = "munnavnc-testkit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+munnavnc-identity.workspace = true
+munnavnc-platform-linux.workspace = true
+sha2.workspace = true

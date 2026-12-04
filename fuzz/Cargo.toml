@@ -1,0 +1,30 @@
+[package]
+name = "munnavnc-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+munnavnc-protocol = { version = "0.1.0", path = "../crates/munnavnc-protocol" }
+
+[[bin]]
+name = "frame_decode"
+path = "src/bin/frame_decode.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "handshake"
+path = "src/bin/handshake.rs"
+test = false
+doc = false
+bench = false
+
+# Keep the fuzz crate out of the main workspace. It needs a nightly toolchain.
+[workspace]
+members = ["."]

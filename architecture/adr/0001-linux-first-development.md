@@ -1,6 +1,6 @@
 # ADR 0001: Linux-first development
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-04
 
 ## Context

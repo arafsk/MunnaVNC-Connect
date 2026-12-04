@@ -1,0 +1,3 @@
+disallowed-methods = [
+  { path = "rustls::ClientConfig::dangerous", reason = "TLS verification must never be disabled" },
+]
